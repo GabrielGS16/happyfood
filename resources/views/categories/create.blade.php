@@ -3,7 +3,7 @@
     <title>Create Category</title>
 </head>
 <body>
-    <h1>Create a New Category</h1>
+    <h1>Criar nova categoria</h1>
     <form action="{{ route('categories.store') }}" method="POST">
         @csrf
         <label for="name_category">Category Name:</label>
@@ -14,6 +14,6 @@
         <br>
         <input type="submit">
     </form>
-    <button><a href="{{ route('categories.index') }}">Back to Categories</a></button>''
+    <button><a href="{{ route('categories.index') }}">Voltar para categorias</a></button>
 </body>
 </html>
